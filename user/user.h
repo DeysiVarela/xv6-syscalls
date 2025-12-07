@@ -24,6 +24,9 @@ int getpid(void);
 char* sys_sbrk(int,int);
 int pause(int);
 int uptime(void);
+int sleep(int ticks);
+int setpriority(int pid, int priority);
+int getmem(int pid);
 
 // ulib.c
 int stat(const char*, struct stat*);

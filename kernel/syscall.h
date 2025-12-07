@@ -20,3 +20,6 @@
 #define SYS_link   19
 #define SYS_mkdir  20
 #define SYS_close  21
+#define SYS_sleep      22   // syscall ya existente en xv6
+#define SYS_setpriority 23  // tu nueva syscall
+#define SYS_getmem     24  // tu nueva syscall
