@@ -1,6 +1,3 @@
-Perfecto, DEYSI 🙌. Aquí tienes un **README.md completo** para tu repositorio, con toda la información organizada y lista para entregar:
-
----
 
 ```markdown
 # xv6 Syscalls Project
@@ -53,8 +50,3 @@ Dentro del shell de xv6 (`$`):
 ## 📌 Conclusiones
 Este proyecto demuestra la extensión de xv6 con nuevas funcionalidades, el manejo de errores de compilación y ejecución, y la importancia de alinear correctamente las definiciones de syscalls entre kernel y espacio de usuario.
 ```
-
----
-
-👉 Con este README tu repositorio queda **documentado y listo para entregar**.  
-¿Quieres que además te prepare una **sección de “Errores comunes y soluciones”** dentro del README para mostrar el proceso de depuración que seguiste (los mensajes de error y cómo los resolviste)?
