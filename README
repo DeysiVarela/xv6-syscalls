@@ -1,48 +1,60 @@
-xv6 is a re-implementation of Dennis Ritchie's and Ken Thompson's Unix
-Version 6 (v6).  xv6 loosely follows the structure and style of v6,
-but is implemented for a modern RISC-V multiprocessor using ANSI C.
+Perfecto, DEYSI 🙌. Aquí tienes un **README.md completo** para tu repositorio, con toda la información organizada y lista para entregar:
 
-ACKNOWLEDGMENTS
+---
 
-xv6 is inspired by John Lions's Commentary on UNIX 6th Edition (Peer
-to Peer Communications; ISBN: 1-57398-013-7; 1st edition (June 14,
-2000)).  See also https://pdos.csail.mit.edu/6.1810/, which provides
-pointers to on-line resources for v6.
+```markdown
+# xv6 Syscalls Project
 
-The following people have made contributions: Russ Cox (context switching,
-locking), Cliff Frey (MP), Xiao Yu (MP), Nickolai Zeldovich, and Austin
-Clements.
+Este repositorio contiene una versión modificada de **xv6-riscv**, el sistema operativo educativo desarrollado por MIT, extendido con nuevas llamadas al sistema para la gestión de procesos y memoria.
 
-We are also grateful for the bug reports and patches contributed by
-Abhinavpatel00, Takahiro Aoyagi, Marcelo Arroyo, Hirbod Behnam, Silas
-Boyd-Wickizer, Anton Burtsev, carlclone, Ian Chen, clivezeng, Dan
-Cross, Cody Cutler, Mike CAT, Tej Chajed, Asami Doi,Wenyang Duan,
-echtwerner, eyalz800, Nelson Elhage, Saar Ettinger, Alice Ferrazzi,
-Nathaniel Filardo, flespark, Peter Froehlich, Yakir Goaron, Shivam
-Handa, Matt Harvey, Bryan Henry, jaichenhengjie, Jim Huang, Matúš
-Jókay, John Jolly, Alexander Kapshuk, Anders Kaseorg, kehao95,
-Wolfgang Keller, Jungwoo Kim, Jonathan Kimmitt, Eddie Kohler, Vadim
-Kolontsov, Austin Liew, l0stman, Pavan Maddamsetti, Imbar Marinescu,
-Yandong Mao, Matan Shabtay, Hitoshi Mitake, Carmi Merimovich,
-mes900903, Mark Morrissey, mtasm, Joel Nider, Hayato Ohhashi,
-OptimisticSide, papparapa, phosphagos, Harry Porter, Greg Price, Zheng
-qhuo, Quancheng, RayAndrew, Jude Rich, segfault, Ayan Shafqat, Eldar
-Sehayek, Yongming Shen, Fumiya Shigemitsu, snoire, Taojie, Cam Tenny,
-tyfkda, Warren Toomey, Stephen Tu, Alissa Tung, Rafael Ubal, unicornx,
-Amane Uehara, Pablo Ventura, Luc Videau, Xi Wang, WaheedHafez, Keiichi
-Watanabe, Lucas Wolf, Nicolas Wolovick, wxdao, Grant Wu, x653, Andy
-Zhang, Jindong Zhang, Icenowy Zheng, ZhUyU1997, and Zou Chang Wei.
+## 🔧 Cambios principales
+- **`setpriority(pid, prio)`**: permite modificar la prioridad de un proceso en ejecución.
+- **`getmem(pid)`**: devuelve el tamaño actual de memoria asignada a un proceso.
 
-ERROR REPORTS
+## 🧪 Programas de prueba incluidos
+- **`prio_test`**: crea procesos y ajusta sus prioridades para observar el comportamiento del scheduler.
+- **`mem_test`**: solicita memoria y muestra el uso actual en bytes mediante la syscall `getmem`.
 
-Please send errors and suggestions to Frans Kaashoek and Robert Morris
-(kaashoek,rtm@mit.edu).  The main purpose of xv6 is as a teaching
-operating system for MIT's 6.1810, so we are more interested in
-simplifications and clarifications than new features.
+## 📚 Objetivo
+El proyecto forma parte de prácticas de **sistemas operativos** y **software engineering**, demostrando:
+- Cómo extender xv6 con nuevas syscalls.
+- El proceso de depuración de errores comunes (faltas de declaración, desfase en números de syscall, wrappers de usuario).
+- La integración completa entre kernel y espacio de usuario.
 
-BUILDING AND RUNNING XV6
+## ⚙️ Compilación y ejecución
+1. Clonar el repositorio:
+   ```bash
+   git clone https://github.com/deysivarela/xv6-syscalls.git
+   cd xv6-syscalls
+   ```
+2. Compilar y ejecutar xv6 en QEMU:
+   ```bash
+   make clean
+   make qemu
+   ```
 
-You will need a RISC-V "newlib" tool chain from
-https://github.com/riscv/riscv-gnu-toolchain, and qemu compiled for
-riscv64-softmmu.  Once they are installed, and in your shell
-search path, you can run "make qemu".
+## ▶️ Ejemplos de uso
+Dentro del shell de xv6 (`$`):
+
+- Probar prioridades:
+  ```bash
+  prio_test
+  ```
+
+- Probar memoria:
+  ```bash
+  mem_test
+  ```
+
+## ✅ Resultados esperados
+- `prio_test` muestra cómo los procesos cambian de prioridad.
+- `mem_test` imprime el uso actual de memoria en bytes.
+
+## 📌 Conclusiones
+Este proyecto demuestra la extensión de xv6 con nuevas funcionalidades, el manejo de errores de compilación y ejecución, y la importancia de alinear correctamente las definiciones de syscalls entre kernel y espacio de usuario.
+```
+
+---
+
+👉 Con este README tu repositorio queda **documentado y listo para entregar**.  
+¿Quieres que además te prepare una **sección de “Errores comunes y soluciones”** dentro del README para mostrar el proceso de depuración que seguiste (los mensajes de error y cómo los resolviste)?
